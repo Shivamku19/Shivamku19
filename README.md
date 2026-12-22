@@ -9,7 +9,7 @@
 
 <br>
 <div align="center">
-  <a href="https://drive.google.com/file/d/1UrHp8tz3HoUirD3l6FrSztmhHDfRN8P6/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-View_Here-4CAF50?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
+  <a href="https://drive.google.com/file/d/1__tFiOlQ9zHW-c3R68imBsxUb0CsNU9f/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-View_Here-4CAF50?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
   <a href="mailto:shivamgzp612005@gmail.com"><img src="https://img.shields.io/badge/Email-shivamgzp612005@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/shivamku19"><img src="https://img.shields.io/badge/LinkedIn-Shivam_Kumar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://leetcode.com/u/BOTUSER01/"><img src="https://img.shields.io/badge/LeetCode-BOTUSER01-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
