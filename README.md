@@ -41,16 +41,8 @@
 | Project | Description | PR |
 |---|---|---|
 | 🌐 [**openchamber**](https://github.com/openchamber/openchamber) | Used the matched hub project for Add to notes on remote sessions | [#9433](https://github.com/openchamber/openchamber/pull/9433) |
-| 🌐 [**openchamber**](https://github.com/openchamber/openchamber) | Kept done sessions visible inside moved worktree groups | [#9360](https://github.com/openchamber/openchamber/pull/9360) |
-| 🌐 [**openchamber**](https://github.com/openchamber/openchamber) | Skipped hosted catalog price fallback for local providers | [#9359](https://github.com/openchamber/openchamber/pull/9359) |
-| 🌐 [**openchamber**](https://github.com/openchamber/openchamber) | Used an opaque background for rendered HTML pages in `/btw` | [#9347](https://github.com/openchamber/openchamber/pull/9347) |
-| 🌐 [**openchamber**](https://github.com/openchamber/openchamber) | Removed duplicate entry IDs when persisting dispatch store | [#9334](https://github.com/openchamber/openchamber/pull/9334) |
-| 🌐 [**openchamber**](https://github.com/openchamber/openchamber) | Reported 403 loopback rejections more clearly in diagnostics | [#9276](https://github.com/openchamber/openchamber/pull/9276) |
-| 🌐 [**openchamber**](https://github.com/openchamber/openchamber) | Fixed unviewed forked sessions opening at the first copied message instead of the fork point | [#9050](https://github.com/openchamber/openchamber/pull/9050) |
 | 🌐 [**local-deep-research**](https://github.com/LearningCircuit/local-deep-research) | Added zero-limit budget poll tests and clarified the `budget_usage` docstring | [#11337](https://github.com/LearningCircuit/local-deep-research/pull/11337) |
 | 🌐 [**Django-CRM**](https://github.com/Django-CRM/Django-CRM) | Added unit tests covering all branches of `parseBulkForm` | [#972](https://github.com/Django-CRM/Django-CRM/pull/972) |
-| 🌐 [**UsTaxes**](https://github.com/ustaxes/UsTaxes) | Updated Y2024 EIC values and fixed the MFJ 0-child cap | [#2785](https://github.com/ustaxes/UsTaxes/pull/2785) |
-| 🌐 [**UsTaxes**](https://github.com/ustaxes/UsTaxes) | Fixed student age limit check in `qualifiesOther` for Y2020-Y2025 | [#2782](https://github.com/ustaxes/UsTaxes/pull/2782) |
 
 </div>
 
